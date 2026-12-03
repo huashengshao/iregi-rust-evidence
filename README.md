@@ -37,6 +37,12 @@ The 6 November report (timing 036, stability 040, amplitude 023) is the release 
 
 The seal check `scripts/check-benchmark-report.py` passes on the old commit `a0c4884` with the 47 left-out files removed (629 sealed sources). It cannot pass on the rewritten history: the seal also covers `dependencies/symbolica-patches/provenance.json`, which the rewrite removed together with the Symbolica patches.
 
+## Added later
+
+Files that TIRust removed after the 7 November copy keep their TIRust path here.
+
+- `docs/research/direct-engine/harness-scratch/prelim-cpu152.jsonl` (54 lines, SHA-256 `36246524240597846c6a1c28d8a7b8af32cb301b864f85c5d6c56fbdfad28b7e`): the preliminary same-CPU (CPU 152) IREGI and COLLIER timings of 30 October 2026 for the 18 opening inputs, cited by TIRust's `docs/research/direct-engine/benchmark-harness.md` (§0 and §7). Not an archival capture. Copied byte for byte on 3 December 2026 from TIRust main `a573685`, where commit `03ee6e5` had added it; TIRust then removed it from its tree.
+
 ## Licence
 
 TIRust's own material is under the 0BSD licence in [LICENSE](LICENSE), as in TIRust. Outputs of other programs (MadGraph5_aMC@NLO/MadLoop, COLLIER, IREGI, NinjaRS, OneLOop) are kept as reference values under those programs' terms.
